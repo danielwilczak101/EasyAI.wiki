@@ -1,4 +1,4 @@
-## [Home](https://github.com/danielwilczak101/EasyNN/wiki)
+## [Home](https://github.com/danielwilczak101/EasyAI/wiki)
 ### EasyAI
 * [Getting Started Guide](#)
 
