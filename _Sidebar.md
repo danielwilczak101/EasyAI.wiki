@@ -13,5 +13,6 @@
   * [Sprint 4](https://github.com/danielwilczak101/EasyNN/projects/10)
 
 ### Engineering Notebooks
-  * [Nate Foster](#)
   * [David Fadini](hhttps://github.com/danielwilczak101/EasyAI/wiki/David-Fadini-Log)
+  * [Nate Foster](#)
+ 
