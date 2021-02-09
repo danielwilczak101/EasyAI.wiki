@@ -3,4 +3,5 @@
 **2/7**    Worked on learning Django - Watching Tutorial Videos
 
 **2/9**    Worked on learning Django - Watching Tutorial Videos
+           
            Created/Assigned tasks for the EasyAI team
