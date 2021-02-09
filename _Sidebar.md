@@ -15,4 +15,5 @@
 ### Engineering Notebooks
   * [David Fadini](https://github.com/danielwilczak101/EasyAI/wiki/David-Fadini-Log)
   * [Nate Foster](https://github.com/danielwilczak101/EasyAI/wiki/Nate-Foster-log)
+  * [Liam Kehoe](#)
  
