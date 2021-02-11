@@ -19,3 +19,6 @@
 * Switched to the EasyAI side from the EasyNN side
 * Watched Python Django Tutorial part 1
 * Started localhost server
+
+### 2/10/21
+* Continued working on the SRS
