@@ -22,3 +22,4 @@
 
 ### 2/10/21
 * Continued working on the SRS
+* Watched Python Django Tutorial part 2
