@@ -12,4 +12,6 @@ SRS Document Work
 
 **2/15**   Worked on setting everything up again on laptop since the drive had gotten corrupted.
 
-**2/16**   Created new branch ai for main framework basis, worked on implementing users into the system. 
+**2/16**   Created new branch ai for main framework basis, 
+worked on implementing users into the system. 
+Create a more modern interface for users using using HTML and CSS
