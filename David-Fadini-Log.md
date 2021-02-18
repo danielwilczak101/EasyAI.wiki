@@ -17,6 +17,10 @@
 
 **2/16**   
 * Created new branch ai for main framework basis, 
-* Worked on implementing users into the system. 
+* Worked on user registration into the system. 
 * Create a more modern interface for users using using HTML and CSS
 * SDD Work
+
+**2/18**
+* Finished incorporating user registration into the project
+* Added a log in and log out capability with basic profile viewing
