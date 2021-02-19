@@ -22,4 +22,24 @@
 
 ### 2/10/21
 * Continued working on the SRS
+* Created the Use Case diagram for EasyAI SRS
 * Watched Python Django Tutorial part 2
+* Created home and about pages
+
+### 2/11/21
+* Finished SRS v1.0
+
+### 2/13/21
+* Started Python Django Tutorial part 3
+
+### 2/16/21
+* Started working on the SDD
+
+### 2/17/21
+* Finished Python Django Tutorial part 3
+* Created stylized templates for the website pages
+* Continued working on the SDD
+
+### 2/18/21
+* Created diagrams for the EasyAI SDD
+* Finished SDD v1.0
