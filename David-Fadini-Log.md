@@ -24,3 +24,14 @@
 **2/18**
 * Finished incorporating user registration into the project
 * Added a log in and log out capability with basic profile viewing
+
+**2/20**
+* Started work on profile overhaul
+
+**2/24**
+**Completed overhaul on profiles**
+* Full new page
+* Shows account information
+* Allows for changes to Username, Password, Profile Picture
+
+Slight changes to news posts 
