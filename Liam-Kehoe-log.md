@@ -43,3 +43,15 @@
 ### 2/18/21
 * Created diagrams for the EasyAI SDD
 * Finished SDD v1.0
+
+### 2/20/21
+* Watched Python Django Tutorial part 4
+* Set up admin page
+
+### 2/22/21
+* Watched Python Django Tutorial part 5
+* Set up database and ran migrations
+
+### 2/23/21
+* Watched Python Django Tutorial part 6
+* Created way for new user to register an account with the website
