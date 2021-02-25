@@ -3,6 +3,7 @@ Here is my log
 2/1 
 * Got assigned to the project
 * Met and got acquainted with the group
+
 2/3
 * Decided on the project with the group, EasyNN
 2/5
