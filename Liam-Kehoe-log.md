@@ -55,3 +55,13 @@
 ### 2/23/21
 * Watched Python Django Tutorial part 6
 * Created way for new user to register an account with the website
+
+### 2/24/21
+* Finished sprint 1 demo
+
+### 3/2/21
+* Attempted to fix issue where new users email would not be saved
+* Started working on SRS v2.0
+
+### 3/4/21
+* Finished SRS v2.0
