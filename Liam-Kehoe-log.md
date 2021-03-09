@@ -65,3 +65,6 @@
 
 ### 3/4/21
 * Finished SRS v2.0
+
+### 3/9/21
+* Started creating the login and logout pages
