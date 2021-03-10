@@ -61,10 +61,14 @@
 
 ### 3/2/21
 * Attempted to fix issue where new users email would not be saved
+** Was not able to fix
 * Started working on SRS v2.0
 
 ### 3/4/21
 * Finished SRS v2.0
 
 ### 3/9/21
-* Started creating the login and logout pages
+* Implemented the login and logout pages
+* Implemented profile page
+* Blocked unregistered users from accessing the profile page
+* Updated Nav bar with working links
