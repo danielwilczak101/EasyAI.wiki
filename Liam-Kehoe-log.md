@@ -69,5 +69,8 @@
 ### 3/9/21
 * Implemented the login and logout pages
 * Implemented profile page
+
+### 3/11/21
+* Finished System Test Plan v1.0
 * Blocked unregistered users from accessing the profile page
 * Updated Nav bar with working links
