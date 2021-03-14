@@ -74,3 +74,7 @@
 
 ### 3/11/21
 * Finished System Test Plan v1.0
+
+### 3/14/21
+* Implemented each user having their own unique user profile
+* Added email and profile picture to the user profiles
