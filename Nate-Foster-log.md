@@ -63,3 +63,13 @@ Here is my log
 
 3/7
 * Finished tutorial 10
+
+3/9
+* Started work with the Test Plan document
+
+3/11
+* Finished the Test Plan document 
+* Fixed a defect on the SRS (former requirement 3.1.1.3) with Jack
+
+3/13
+* Looked into HTML forms and submission with the EasyGA software
