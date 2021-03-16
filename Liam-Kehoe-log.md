@@ -82,3 +82,7 @@
 ### 3/15/21
 * Implemented way for user to update their profile information
 * Profile pictures now display next to posts on homepage
+
+### 3/16/21
+* Pip installed EasyGA
+* Integrated basic EasyGA functions into the EasyAI framework
