@@ -78,3 +78,7 @@
 ### 3/14/21
 * Implemented each user having their own unique user profile
 * Added email and profile picture to the user profiles
+
+### 3/15/21
+* Implemented way for user to update their profile information
+* Profile pictures now display next to posts on homepage
