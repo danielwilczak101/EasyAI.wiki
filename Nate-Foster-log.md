@@ -73,3 +73,19 @@ Here is my log
 
 3/13
 * Looked into HTML forms and submission with the EasyGA software
+
+3/14
+* Started implementation of EasyGA into a web page
+
+3/15
+* Worked on testing and fixing bugs on implementation
+
+3/17
+* Finished EasyGA implementation code
+* Started work on the SDD changes
+
+3/18
+* Completed the updates needed for the SDD
+
+3/19
+* Uploaded changes to GitHub for EasyGA integration
