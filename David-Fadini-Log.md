@@ -35,3 +35,30 @@
 * Allows for changes to Username, Password, Profile Picture
 
 Slight changes to news posts 
+
+**2/25**
+* Sprint 1 demo
+
+**3/3**
+* SRS Work
+
+**3/4** 
+* SRS Work
+
+**3/9**
+* Test Plan document created and worked on
+
+**3/11**
+* Test Plan document work
+
+**3/16**
+* Attempted EasyGA install for the implementation, but cannot get it installed 
+* Work on SDD
+
+**3/18**
+* Worked on implementing the EasyGA base framework into the current project in the ai branch
+* Work on SDD
+
+**3/23** 
+* Worked on adding a CSS style to the webpage for the implementation, unfortunately that seems to have broken it so it will be a no go
+
