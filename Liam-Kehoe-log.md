@@ -86,3 +86,6 @@
 ### 3/16/21
 * Pip installed EasyGA
 * Integrated basic EasyGA functions into the EasyAI framework
+
+### 3/24/21
+* Worked on the sprint 2 demo
