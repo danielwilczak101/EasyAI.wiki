@@ -89,3 +89,12 @@ Here is my log
 
 3/19
 * Uploaded changes to GitHub for EasyGA integration
+
+3/22
+* Worked on integrated with David's code
+
+3/24
+* Continued to try to fix the errors with the integration
+
+3/25
+* Finished final changes to the Sprint demo
