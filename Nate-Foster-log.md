@@ -1,4 +1,4 @@
-Here is my log
+Nate Foster Log
 
 2/1 
 * Got assigned to the project
@@ -98,3 +98,60 @@ Here is my log
 
 3/25
 * Finished final changes to the Sprint demo
+
+3/31
+* Finished integrating and adapting David's code
+
+4/2
+* Started work on a method of getting user input capabilities
+* Made slight alterations to the test plan
+
+4/4
+* Rewatched all of the informational guides for the models and forms
+
+4/6
+* Worked on the test plan
+
+4/8
+* Had a meeting with David and Liam about the remaining work for the final sprint
+
+4/10
+* Started work on class-based views to allow for the form to be slotted in easily
+
+4/12
+* Worked on SRS until I was satisfied with it to be final
+
+4/13
+* Worked on SDD until I was satisfied with it to be final
+
+4/15
+* Finished class-based views
+
+4/17
+* Wrote the code for the user input form
+
+4/19
+* Started working on the model for the form
+* Researched a lot about models for the final integration
+
+4/20
+* Worked on Test Plan until I was satisfied with it to be final
+
+4/22
+* Finished majority of code for user input and model
+* Started work on debugging the errors
+
+4/24
+* Researched _meta class to try to resolve the last persisting error
+
+4/26
+* Attempted to rewrite the code for the form and model to resolve the error
+
+4/27
+* This is where I resigned, the _meta error was too daunting to overcome
+
+4/28
+* Worked with David and Liam on final demo and presentation
+
+4/29
+* Presented final sprint demo
