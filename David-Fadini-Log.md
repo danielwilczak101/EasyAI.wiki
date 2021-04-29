@@ -62,3 +62,31 @@ Slight changes to news posts
 **3/23** 
 * Worked on adding a CSS style to the webpage for the implementation, unfortunately that seems to have broken it so it will be a no go
 
+**3/25**
+* Finalizing sprint demo
+
+**4/4**
+* Work on documentation - Test plan
+
+**4/6**
+* Work on documentation - Test plan
+
+**4/8**
+* EasyAI meeting about the final sprint/ work distrobution
+
+**4/13**
+* Work on documentation - SRS, SDD
+
+**4/15**
+* Work on documentation - SRS, SDD
+
+**4/20**
+* Worked on incorporating javascript into the form page to allow for more complex actions to be done, but it is not going smoothly as I am unable to get it to just work
+
+**4/27**
+* Incorporated the addition of a button and successful javascrpit to have the user press a button to run the EasyGA integration and display the information
+
+**4/28**
+* Worked with the EasyAI team on the final demo and the final presentation 
+
+
