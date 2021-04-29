@@ -89,3 +89,37 @@
 
 ### 3/24/21
 * Worked on the sprint 2 demo
+
+### 3/30/21
+* Attempted to flush out appearance of EasyGA within EasyAI framework
+
+### 4/5/21
+* Worked on Test Plan v2.0
+
+### 4/8/21
+* Continued attempting to flush out appearance of EasyGA within EasyAI framework
+
+### 4/12/21
+* Had to recover and move all my work from my previous laptop to my new laptop, as my old laptop broke
+
+### 4/13/21
+* Continued moving files over from old computer
+
+### 4/14/21
+* Worked on the final versions of the SDD and the SRS
+
+### 4/20/21
+* Finished the final version of the test plan
+
+### 4/22/21
+* Attempted to get javascript version of button working in the Django interface
+
+### 4/25/21
+* Attempted to get python version of button working in the Django interface
+
+### 4/27/21
+* Started creating final presentation
+
+### 4/28/21
+* Recorded the final demo
+* Finished creating the final presentation
